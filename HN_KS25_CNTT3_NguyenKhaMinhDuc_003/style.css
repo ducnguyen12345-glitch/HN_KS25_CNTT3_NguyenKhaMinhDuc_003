@@ -1,0 +1,167 @@
+*{
+    
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: #0a0e27;
+}
+
+header{
+    background-color: #764aa3;
+    height: 250px;
+    text-align: center;
+    padding-top: 45px;
+    color: white;
+    line-height: 1.6;
+    position: relative;
+}
+
+.title h1{
+    font-size: 50px;
+    text-shadow: 0 4px 10px rgba(255, 255, 255, 0.15);
+}
+.title p{
+    font-size: 20px;
+}
+
+button{
+    margin-top: 25px;
+    background-color: #f193fa;
+    color: white;
+    padding: 10px 26px;
+    border-color: transparent;
+    border-radius: 50px;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 12px rgba(255, 255, 255, 0,15);
+}
+
+button:hover{
+    background-color: #f54f9c;
+    transform: translateY(-3px);
+}
+
+.icon-header1{
+    font-size: 100px;
+    position: absolute;
+    bottom: 160px;
+    left: 80px;
+}
+
+
+.icon-header2{
+    font-size: 100px;
+    position: absolute;
+    top: 165px;
+    right: 120px;
+}
+
+
+
+.card{
+    line-height: 1.4;
+    background-color: #2b5299;
+    border: 1px solid #4b68bd;
+    margin: 12px 0;
+    padding: 20px 20px;
+    width: 858px;
+    display: block;
+    color: white;
+    border-radius: 20px;
+}
+
+.card h1{
+    color: #ffd83c;
+}
+
+.note{
+    background-color: #3e5e8e;
+    border-left: #ffd83c;
+    padding: 14px 20px;
+    border-radius: 8px;
+}
+
+.card:hover{
+    border-color: #f093fb;
+}
+
+
+
+.div-table h1{
+    text-align: center;
+    color: #ffd83c;
+}
+
+table{
+    background-color: #1b3263;
+    color: white;
+    border-color: #1b3263;
+    border-radius: 10px;
+    width: 860px;
+}
+
+table thead{
+    background-color:#764aa3 ;
+}
+
+tbody tr:hover{
+    background-color: #31488b;
+}
+
+.note2{
+    background-color: #f5576c;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    width: 860px;
+    font-size: 20px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.form h1{
+    color: #ffd83c;
+}
+
+form label{
+    color: #ffd83c;
+}
+
+.form{
+    
+    background-color: #1e3d73;
+    width: 860px;
+    padding: 20px 20px
+    border-radius
+}
+
+.form p{
+    color: white;
+}
+
+form input{
+    width: 100%;
+}
+
+form button{
+    background-color: #344481;
+    color: white;
+}
+
+.
+
+hr{
+    color: #677eeb;
+}
+
+footer{
+    text-align: center;
+    color: white;
+}
+
+
+
